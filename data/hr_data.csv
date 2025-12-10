@@ -1,0 +1,11 @@
+Age,Gender,Salary,Experience,Attrition
+25,Female,30000,1,No
+28,Male,35000,2,No
+32,Female,42000,5,Yes
+45,Male,60000,10,No
+38,Female,52000,7,Yes
+29,Male,34000,3,No
+41,Male,58000,9,Yes
+36,Female,49000,6,No
+27,Male,33000,2,No
+50,Female,75000,15,Yes
